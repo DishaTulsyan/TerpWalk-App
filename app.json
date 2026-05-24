@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "RealWalk",
+    "slug": "realwalk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F0F0F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.umd.realwalk",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "RealWalk uses your location to show your position on the campus map and plan safe routes.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "RealWalk uses your location to share with your emergency contact.",
+        "NSContactsUsageDescription": "RealWalk accesses contacts so you can select your emergency contact.",
+        "NSUserTrackingUsageDescription": "Your location is used only for campus safety features."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F0F0F"
+      },
+      "package": "com.umd.realwalk",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "READ_CONTACTS",
+        "SEND_SMS"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY_HERE"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow RealWalk to use your location to show your position on the campus map."
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Allow RealWalk to access your contacts to set up your emergency contact."
+        }
+      ]
+    ]
+  }
+}
